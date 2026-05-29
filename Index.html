@@ -1,33 +1,148 @@
-<!DOCTIPE html>
-<html lang="en">
-  <head>
-    <title>judul title</title>
-  </head>
-<!DOCTIPE html>
+<!DOCTYPE html>
 <html>
-  <head>
-    <title>judul title</title>
-  </head>
- <body style="background-color:powderblue;">
-   <h1>pelatihan html </h1>
-   <p>ini adalah paragraf pertama buat pembelajaran</p>
-   <br>
-   <a href="https://siakad.unhasy.ac.id/">ini adalah link siakad </a><br>
-   <img src="gambar.png" alt="ini adalah gambar cabe" with="140" height ="150" <br>
-   <p style="color:red;">ini paragraft warna</p>
-   <hr>
-   <h1 style="font-size:50px;"> judul apa aja </h1>
-   <pre>
-  My Bonnie lies over the ocean.
-
-  My Bonnie lies over the sea.
-
-  My Bonnie lies over the ocean.
-
-  Oh, bring back my Bonnie to me.
-</pre>
-<h1 style="text-align:center;">tengahkan</h1>
-
- </body>
-  
+<head>
+  <title>Portofolio Saya</title>
+  <style>
+    body{
+      background-color:lightblue;
+      font-family:Arial;
+      text-align:center;
+      margin:0;
+      padding:0;
+    }
+    nav {
+      margin-bottom:20px;
+      display:flex;
+      justify-content:center;
+      gap: 20px;
+    }
+    nav a{
+      margin:10px;
+      text-decoration:none;
+      font-weight:bold;
+      color:black;
+      transition:0.3s;
+    }
+    nav a:hover{
+      color:red;
+    }
+    section{
+      background-color:white;
+      margin:20px;
+      padding:20px;
+      border-radius:10px;
+      width:300px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1) ;
+    }
+    header{
+      background-color:white;
+      padding:30px;
+      margin-bottom:20px;
+      border-radius:10px;
+    }
+    header h1{
+      margin:0;
+    }
+    header p{
+      margin-top:10px;
+      color:gray;
+    }
+    footer{
+      margin:20px;
+      padding:15px;
+      color:gray;
+    }
+    @media (max-widt:600px){
+      section{
+        margin:10px;
+        padding:15px;
+      }
+      header{
+        background:white;
+        margin:20px;
+        border-radius:15px;
+        display:flex;
+        padding:40px;
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+        box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      }
+      nav a{
+        display:inline-block;
+        margin:5px;
+        font-size:14px;
+        
+      }
+    }
+    .container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      padding:20px;
+      gap:20px
+    }
+    *{
+      transition:all 0.3s ease;
+    }
+    section:hover{
+      transform: translateY(-5px);
+      box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    }
+    .dark{
+      background-color:#1e1e1e;
+      color:white;
+    }
+    .dark section{
+      background-color:#2c2c2c;
+      color:white;
+    }
+    header img{
+      border-radius:50%;
+      margin-bottom:10px;
+      height:100px;
+      width:100px;
+      
+    }
+  </style>
+</head>
+  <body>
+    <header>
+      <img src="Gambar.png" alt="logo">
+      <h1>Portofolio Revan</h1>
+      <p>selamat datang di website saya</p>
+    </header>
+    <nav>
+      <a href="#">home</a>
+      <a href="#">about</a>
+      <a href="#">contact</a>
+    </nav>
+    <div class="container">
+    <section id="about">
+      <h2>Tentang Saya </h2>
+      <p>saya sedang belajar HTML <br>untuk membuat website portofolio</p>
+    </section>
+    <section id="skills">
+      <h2>Skill Saya</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </section>
+    <section id="project">
+      <h2>Project Saya</h2>
+      <p>project 1: website portofolio</p>
+      <p>project 2: latihan HTML dasar</p>
+    </section>
+    <section id="contact">
+      <h2>Kontak Saya</h2>
+      <p>Email: revanza@gmail.com</p>
+      <p>Instagram: @revanza</p>
+      <p>WhatsApp: 0821549901</p>
+    </section>
+    </div>
+    <footer>
+      <p>© 2026 Portofolio Revan</p>
+    </footer>
+  </body>
 </html>
